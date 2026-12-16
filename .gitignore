@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.sqlite3
+*.db
+# The pre-computed scored_risks.db IS meant to ship with the app (read-only
+# dataset served by the deployed backend) -- do not ignore it.
+!data/scored_risks.db
+
+# PDFs (stored locally)
+data/pdfs/*.pdf
+
+# Pre-run safety snapshots created by the upload pipeline (local-only, not deployment data)
+data/backups/
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
